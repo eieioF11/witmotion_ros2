@@ -1,4 +1,6 @@
 #include "witmotion_ros2/witmotion_node.hpp"
+#include <cmath>
+#include <numeric>
 
 WITMotionNode::WITMotionNode()
     : Node("witmotion_node"),

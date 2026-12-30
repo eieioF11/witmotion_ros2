@@ -1,7 +1,9 @@
 #ifndef WIT_TTL_ROS2__WITMOTION_NODE_HPP_
 #define WIT_TTL_ROS2__WITMOTION_NODE_HPP_
 
+#include <atomic>
 #include <chrono>
+#include <ctime>
 #include <rclcpp/rclcpp.hpp>
 #include <sensor_msgs/msg/imu.hpp>
 #include <sensor_msgs/msg/magnetic_field.hpp>

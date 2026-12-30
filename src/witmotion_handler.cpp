@@ -1,5 +1,6 @@
 #include "witmotion_ros2/witmotion_handler.hpp"
 #include "witmotion_ros2/witmotion_commands.hpp"
+#include <cmath>
 #include <numeric>
 #include <cstring>
 #include <thread>
